@@ -1,0 +1,15 @@
+## Overview 
+
+Our game is called Robo Raiders. Set in the year 2040, it follows our character, the Spaceman (the 1st human to land on Mars), as he tries to fend off advanced robots and their alien masters after his rocket is destroyed on Mars. The player (Spaceman) will collect scraps (or "points") from each enemy killed, using them to progress and get stronger throughout the match. The player will have 2 default attacks: melee and ranged. It will be a 2D, wave-based survival horde game mode with a boss fight and a main quest at the end, if the player can unlock it. It will also use GenAI on the enemies' side to study the player's movements and combat style, then counter them. The intended platform will be PC, and it will be developed in Unity. 
+
+## Systems and Technology 
+
+Robo Raiders will be developed using the Unity game engine and will primarily be programmed in C#. Unity will be used to create the 2D game environment and manage the main gameplay systems, including player movement, combat, enemy interactions, enemy waves, the user interface, animations, and the boss fight. The game will be developed for PC, so development and testing will be performed on computers capable of running Unity and the completed game. The game itself should not be intensive in terms of hardware requirements. Git and GitHub will be used for version control and team collaboration, allowing team members to work on different parts of the project while keeping the source code and game files organized.  
+
+The enemy system will incorporate artificial intelligence and machine learning techniques so that enemies can respond and adapt to the player's behavior, helping increase the game's challenge as the player progresses. Unity has a built-in toolkit for AI integration, so we hope it is a simple enough implementation despite the complexity of the concept. During development, the team will use Unity's built-in debugging and testing tools to identify issues and verify that the gameplay systems work together correctly. More specific testing techniques and tools may be added as the team progresses through the course.  
+
+## Feasibility Study 
+
+We believe that this project will be feasible to complete within the deadline despite the challenges we are expecting. Creating a Unity game within the deadline should be doable, so we are adding the extra challenge of incorporating machine learning algorithms into our enemy design to increase the game's difficulty. This should be feasible because of our large 5-man team consisting of our team lead Will, our game designer Walter, our AI developer Owen, and Minh and Dianelsa as our agile developers. We have individuals with experience in game development in Unity as well as members with experience with AI learning, and we believe these skillsets make us qualified to complete this project within the deadline. One of the challenges we predict is implementing the AI in a way that functions well while also maintaining performance goals, but the idea is that once it is implemented, it will take away much of the heavy lifting of having to over-engineer a "standard" enemy AI to account for player input. 
+
+ 
